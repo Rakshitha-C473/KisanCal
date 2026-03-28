@@ -1,0 +1,5 @@
+{
+  "name": "KisanCall AI",
+  "description": "A voice assistant for farmers providing agricultural guidance in multiple languages.",
+  "requestFramePermissions": ["microphone", "geolocation"]
+}
